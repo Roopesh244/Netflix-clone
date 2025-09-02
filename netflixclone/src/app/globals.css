@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+
+html, body {
+  overflow-x: hidden; /* ✅ allow scrolling vertically */
+  overflow-y: auto;
+  height: auto;
+  background-color: transparent;
+}
+/* Smaller, Netflix-style arrows */
+.swiper-button-next,
+.swiper-button-prev {
+  color: white !important;
+  transform: scale(0.6); 
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.swiper-button-next {
+  right: -3px;
+}
+.swiper-button-prev {
+  left: -3px;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
